@@ -12,6 +12,8 @@ from .hf_adapter import LocalHFAdapter
 from .runner import benchmark_digest, canonical_manifest_json, run_suite
 
 
+import utils.transport
+import utils.session
 def _emit(value: object) -> None:
     print(json.dumps(value, ensure_ascii=False, separators=(",", ":"), sort_keys=True))
 
