@@ -11,3 +11,7 @@ For a separate optional appraisal study, an authored A>B in C1 and B>A in C2 pat
 Human research anchors: Muth & Carbon (2013), https://pubmed.ncbi.nlm.nih.gov/23743342/ ; fluency/prediction/motivation, https://pmc.ncbi.nlm.nih.gov/articles/PMC10725759/ . Analogy only.
 
 No benchmark result, architecture advantage, subjective experience, reward-state change, or deployed integration is claimed. Do not add a reward objective to SPM without separate evidence and approval.
+
+## Follow-up: representational mobility
+
+Distinguish reversible changes of representation preserving specified invariants from perspective changes requiring contextual reinterpretation and lossy transformations that erase distinctions. A neutral eight-state three-bit illustration verified bijective rotations/reflections preserving Hamming weight; an erasing operation had four distinct outputs. Bit symmetry alone is not semantic preservation. A future evaluation could use paraphrase/inverse reconstruction, explicit perspective changes and matched irrelevant permutations; require independent proposition, referent, modality, scope and provenance fidelity. This is a proposal, not a benchmark result. O'Regan & Noë's sensorimotor theory (https://pubmed.ncbi.nlm.nih.gov/12239892/) is an analogy, not evidence of machine sensation. No pleasure score or reward objective is required.
